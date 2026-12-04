@@ -17,6 +17,8 @@
 
 ### About Me
 
+<img src="avatar.jpg" width="155" align="right" alt="alfavz avatar" />
+
 ```yaml
 name:      Muhammad Rihan Vareza
 handle:    alfavz
@@ -25,6 +27,8 @@ focus:     Offline-first tools for Android & Windows
 approach:  Prompt-driven builder
 portfolio: https://www.fareza.eu.cc
 ```
+
+<br clear="right" />
 
 ---
 
