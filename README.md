@@ -78,11 +78,6 @@ portfolio: https://www.fareza.eu.cc
 
   <img height="165" src="https://streak-stats.demolab.com?user=alfavz&hide_border=true&background=0B0D11&border=232A3B&ring=5E6AD2&fire=34D399&currStreakLabel=5E6AD2&sideLabels=9BA6BE&dates=67728A&sideNums=EEF1F7&currStreakNum=EEF1F7" alt="GitHub Streak" />
 
-  <br /><br />
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alfavz&bg_color=0B0D11&color=9BA6BE&line=5E6AD2&point=34D399&area=true&hide_border=true&custom_title=Commit%20Graph" width="100%" alt="Activity Graph" />
-</div>
-
 ---
 
 ### Connect
