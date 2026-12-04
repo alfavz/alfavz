@@ -3,13 +3,6 @@
 
   <br /><br />
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=alfavz&label=Profile%20Views&color=5E6AD2&style=flat-square" alt="Profile Views" />
-    <img src="https://img.shields.io/github/followers/alfavz?label=Followers&style=flat-square&color=5E6AD2&logo=github" alt="Followers" />
-    <img src="https://img.shields.io/github/stars/alfavz?label=Stars&style=flat-square&color=5E6AD2&logo=github" alt="Stars" />
-    <a href="https://www.fareza.eu.cc">
-      <img src="https://img.shields.io/badge/Portfolio-www.fareza.eu.cc-34D399?style=flat-square&labelColor=0B0D11" alt="Portfolio" />
-    </a>
   </p>
 </div>
 
@@ -17,7 +10,7 @@
 
 ### About Me
 
-<img src="assets/ryo-icon.jpg" width="165" align="right" alt="Ryo Yamada" />
+<img src="assets/ryo-icon.jpg" width="165" align="left" alt="Ryo Yamada" />
 
 ```yaml
 name:      Muhammad Rihan Vareza
