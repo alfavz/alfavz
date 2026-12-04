@@ -6,7 +6,7 @@
 
 Hey, I'm **Muhammad Rihan Vareza** (`alfavz`). I build lightweight, practical apps for Android and Windows — focused on offline-first tools that just work.
 
-- Website: [www.fareza.eu.cc](https://www.fareza.eu.cc)
+- Portfolio: [www.fareza.eu.cc](https://www.fareza.eu.cc)
 
 ### Projects
 
