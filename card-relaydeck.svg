@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 142" width="420" height="142" role="img" aria-label="RelayDeck — Windows ADB Control Center">
+  <rect x="1" y="1" width="418" height="140" rx="10" fill="#0E121A" stroke="#232A3B" stroke-width="1.2"/>
+  <line x1="14" y1="2" x2="406" y2="2" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+
+  <circle cx="26" cy="28" r="5" fill="#5E6AD2"/>
+  <text x="40" y="33" fill="#EEF1F7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">RelayDeck</text>
+  <rect x="330" y="18" width="68" height="20" rx="5" fill="#172033" stroke="#283552" stroke-width="1"/>
+  <text x="364" y="32" text-anchor="middle" fill="#93A1FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">v1.0.0</text>
+
+  <text x="22" y="64" fill="#9BA6BE" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="13">Lightweight Windows control center for scrcpy,</text>
+  <text x="22" y="83" fill="#9BA6BE" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="13">gnirehtet, and offline USB file transfers.</text>
+
+  <text x="22" y="118" fill="#67728A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">github.com/alfavz/RelayDeck · Windows x64</text>
+</svg>
