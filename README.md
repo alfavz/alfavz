@@ -17,7 +17,7 @@
 
 ### About Me
 
-<img src="avatar.jpg" width="155" align="right" alt="alfavz avatar" />
+<img src="assets/ryo-icon.jpg" width="165" align="right" alt="Ryo Yamada" />
 
 ```yaml
 name:      Muhammad Rihan Vareza
@@ -109,6 +109,8 @@ portfolio: https://www.fareza.eu.cc
 <br />
 
 <div align="center">
+  <img src="assets/ryo-banner.jpg" width="520" alt="Ryo Yamada Banner" />
+  <br /><br />
   <sub>Star a repository if you find it useful · © 2026 alfavz</sub>
   <br /><br />
   <img src="footer.svg" alt="footer wave" width="100%" />
